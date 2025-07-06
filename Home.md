@@ -1,4 +1,4 @@
-**__ Welcome to the Robust-Human-Target-Detection. wiki!**
+_**Welcome to the Robust-Human-Target-Detection. wiki!**_
 
 #   Introduction  #
 A fast expanding area of computer vision, human action detection has uses in
