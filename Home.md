@@ -1,6 +1,5 @@
 Welcome to the Robust-Human-Target-Detection. wiki!
 
-![Screenshot 2025-07-05 151152](https://github.com/user-attachments/assets/0733a1f0-5747-4440-8e21-bb782df4de44)
 #   Introduction  #
 A fast expanding area of computer vision, human action detection has uses in
 many different sectors including video surveillance, sports analysis, healthcare
